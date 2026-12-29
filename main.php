@@ -19,7 +19,7 @@
             <h2>articles</h2>
             <?php 
             $conn = mysqli_connect("localhost", "root", "", "wiki");
-            $sql = "SELECT id,name FROM post";
+            $sql = "SELECT id,name FROM post ORDER BY name";
             $result = mysqli_fetch_all(mysqli_query($conn, $sql));
             foreach ($result as $row) {
                 echo "<a href='article.php?id=" . $row[0] . "'>" . $row[1] . "</a> <br>";

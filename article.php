@@ -26,7 +26,7 @@
             for ($i=0; $i < count($result_content); $i++) { 
                 if ($i % 2 == 1) {
 
-                    echo "<a href='#" . trim(str_replace(" ", "", $result_content[$i])) . "'>$result_content[$i]</a>";
+                    echo "<a href='#" . trim(str_replace(" ", "", $result_content[$i])) . "'>$result_content[$i]</a> <br>";
                 }                
             }
             ?>

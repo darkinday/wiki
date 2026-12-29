@@ -24,10 +24,10 @@
 
             ?>
             <form action="" method="post">
-                <label for="name">persons name</label><br>
+                <label for="name">name</label><br>
                 <input type="text" maxlength='50' name="name" id="name" required value="<?php echo $result[0];?>"> <br>
                 <label for="aside_content">content of the right side panel</label> <br>
-                <textarea name="aside_content" id="aside_content" maxlength="200" rows="5" cols="20" required ><?php echo $result[2];?></textarea> <br>
+                <textarea name="aside_content" id="aside_content" maxlength="150" rows="5" cols="20" required ><?php echo $result[2];?></textarea> <br>
                 <label for="content">main content of the article</label> <br>
                 <textarea name="content" id="content" maxlength="10000" rows="10" cols="90" required ><?php echo $result[1];?></textarea> <br>
                 <label for="img">photo</label> <br>
